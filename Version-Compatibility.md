@@ -12,6 +12,7 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
+| v0.2.21 | 2026-07-02 | No (compatible with v0.2.20) | Crate-on-deck can no longer sink a moored boat; no phantom copy of a carried item for joiners; drop-settle frame fix |
 | v0.2.20 | 2026-07-02 | **Yes - all players must update** | Mission crates visible to late joiners; dropped items rest in the same spot for everyone |
 | v0.2.19 | 2026-07-01 | **Yes - all players must update** | Guest sleep hard-freeze fix; real ocean/wave sync; join robustness; stall-buy validation; reliable quit-to-menu saves |
 | v0.2.18 | 2026-06-30 | No | Guest dock-stall buying fixed; reliable join wallet sync |
