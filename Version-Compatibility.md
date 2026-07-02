@@ -1,0 +1,31 @@
+# Version Compatibility
+
+## The rule
+
+**Every crew member must run the exact same mod version, and the same Sailwind version (v0.38).**
+
+The network format is not yet versioned, so there is no handshake to catch a mismatch - mixed builds can fail to join or, worse, **desync silently**. When in doubt, have everyone re-extract the latest release zip and overwrite.
+
+## Wire-format changes by release
+
+Releases marked "wire changed" altered the network format: a client on that version cannot play with a host on an older one (and vice versa). Even for releases that did not change the wire, running identical versions is the only supported configuration.
+
+| Version | Date | Wire changed? | Highlights |
+|---------|------|---------------|-----------|
+| v0.2.20 | 2026-07-02 | **Yes - all players must update** | Mission crates visible to late joiners; dropped items rest in the same spot for everyone |
+| v0.2.19 | 2026-07-01 | **Yes - all players must update** | Guest sleep hard-freeze fix; real ocean/wave sync; join robustness; stall-buy validation; reliable quit-to-menu saves |
+| v0.2.18 | 2026-06-30 | No | Guest dock-stall buying fixed; reliable join wallet sync |
+| v0.2.17 | 2026-06-30 | No | Hotfix: remote players off the boat / in the water |
+| v0.2.16 | 2026-06-30 | **Yes - all players must update** | Guest steering and dock push; anchor/trim sync; boat purchases and shipyard orders sync; NPC boat sync |
+| v0.2.15 | 2026-06-30 | **Yes - all players must update** | Wrong-item-spawn fix; crew sleep deadlock fix; clean-slate joins |
+| v0.2.14 | 2026-06-30 | No | Guest pass-out-under-way fix |
+| v0.2.13 | 2026-06-29 | **Yes - all players must update** | Recovery crate/furniture fixes; under-dock join spawn; mooring flood fix |
+| v0.2.10 - v0.2.12 | 2026-06-29 | No | Item/crate sync hardening |
+| v0.2.1 - v0.2.9 | 2026-06-26..28 | Mixed early builds | Rapid-fire first-session fixes |
+| v0.2.0-alpha | 2026-06-25 | Baseline | First crew (N-player) release |
+
+See [CHANGELOG.md](https://github.com/DiamondMiner99/sailwind-coop/blob/main/CHANGELOG.md) for full details on every release.
+
+## Game version
+
+The mod targets **Sailwind v0.38**. Game updates can break the Harmony hooks, so a new Sailwind patch may need a mod update before co-op works again - check the [Releases page](https://github.com/DiamondMiner99/sailwind-coop/releases).
