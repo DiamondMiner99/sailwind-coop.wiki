@@ -6,6 +6,7 @@
 - [Troubleshooting](Troubleshooting)
 
 **Reference**
+- [Roadmap](Roadmap)
 - [Version Compatibility](Version-Compatibility)
 - [Known Issues](Known-Issues)
 - [FAQ](FAQ)
