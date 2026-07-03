@@ -12,6 +12,7 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
+| v0.2.23 | 2026-07-03 | No (v0.2.22 can still join, but the new syncs need everyone updated) | Lobby security fix (private, host-only admission); giant-item, sell-payment, stove-slot, ship-fling, phantom-fish, oakum-from-dock fixes; NEW: nailing, chip log, charting-kit and spending-feed sync |
 | v0.2.22 | 2026-07-02 | **Yes - all players must update** | Evening playtest batch: embark self-heal, wave-timing slew, shop purchases in-hand + cooked state, oakum, inspection fix, kettle/liquids, fishing for crew, rope contention, dock fall-through, pipe/pocket items, shared dirt, vanilla sleep rates, join resilience, ping overlay |
 | v0.2.21 | 2026-07-02 | No (compatible with v0.2.20) | Crate-on-deck can no longer sink a moored boat; no phantom copy of a carried item for joiners; drop-settle frame fix |
 | v0.2.20 | 2026-07-02 | **Yes - all players must update** | Mission crates visible to late joiners; dropped items rest in the same spot for everyone |
