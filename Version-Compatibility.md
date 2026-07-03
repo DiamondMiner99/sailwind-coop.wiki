@@ -12,7 +12,6 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
-| v0.2.23 | 2026-07-02 | No (compatible with v0.2.22) | **Security**: lobby is now private/invite-only and the host controls admission (AllowCrewInvites config for crew +1s) |
 | v0.2.22 | 2026-07-02 | **Yes - all players must update** | Evening playtest batch: embark self-heal, wave-timing slew, shop purchases in-hand + cooked state, oakum, inspection fix, kettle/liquids, fishing for crew, rope contention, dock fall-through, pipe/pocket items, shared dirt, vanilla sleep rates, join resilience, ping overlay |
 | v0.2.21 | 2026-07-02 | No (compatible with v0.2.20) | Crate-on-deck can no longer sink a moored boat; no phantom copy of a carried item for joiners; drop-settle frame fix |
 | v0.2.20 | 2026-07-02 | **Yes - all players must update** | Mission crates visible to late joiners; dropped items rest in the same spot for everyone |
