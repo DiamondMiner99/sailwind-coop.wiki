@@ -12,6 +12,7 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
+| v0.2.27 | 2026-07-10 | No (compatible with v0.2.25/v0.2.26; each fix protects the machine that sees the bug) | Hotfix: violent lunge when a crewmate winches in someone else's anchor; moor rope vanishing on one machine only after long sessions; sails stuck looking furled for crew after a shipyard sail change |
 | v0.2.26 | 2026-07-10 | No (compatible with v0.2.25; the fix protects updated machines) | Hotfix: anchor rope stretched endlessly toward a distant island for joining players (ship pivoting/drifting around the rope) - the guest's anchor was frozen at their own pre-join location and physically tethered the boat |
 | v0.2.25 | 2026-07-10 | Additive (v0.2.24 can still join; crouch, persistence and most fixes need everyone updated) | MAJOR: crouch on avatars; guest inventory/vitals persist per host; join/admission overhaul (v0.2.23+ silently refused guests); guest sleep-warp crash fix; guest item-dupe fix + ghost self-clean; items float again (v0.38 vanilla regression); land pickup sync; mooring/lantern join sync |
 | v0.2.24 | 2026-07-04 | No (v0.2.22+ can still join; the rope/anchor fixes only protect updated machines) | Crew-wide "sails let out on their own" fix (rope broadcast gating + controller deadzone); wheel visual desync; docking line stretched into the ocean; anchor drop/raise sync (was silently dead) |
