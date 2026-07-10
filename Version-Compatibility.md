@@ -12,6 +12,7 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
+| v0.2.25 | 2026-07-10 | Additive (v0.2.24 can still join; crouch, persistence and most fixes need everyone updated) | MAJOR: crouch on avatars; guest inventory/vitals persist per host; join/admission overhaul (v0.2.23+ silently refused guests); guest sleep-warp crash fix; guest item-dupe fix + ghost self-clean; items float again (v0.38 vanilla regression); land pickup sync; mooring/lantern join sync |
 | v0.2.24 | 2026-07-04 | No (v0.2.22+ can still join; the rope/anchor fixes only protect updated machines) | Crew-wide "sails let out on their own" fix (rope broadcast gating + controller deadzone); wheel visual desync; docking line stretched into the ocean; anchor drop/raise sync (was silently dead) |
 | v0.2.23 | 2026-07-03 | No (v0.2.22 can still join, but the new syncs need everyone updated) | Lobby security fix (private, host-only admission); giant-item, sell-payment, stove-slot, ship-fling, phantom-fish, oakum-from-dock fixes; NEW: nailing, chip log, charting-kit and spending-feed sync |
 | v0.2.22 | 2026-07-02 | **Yes - all players must update** | Evening playtest batch: embark self-heal, wave-timing slew, shop purchases in-hand + cooked state, oakum, inspection fix, kettle/liquids, fishing for crew, rope contention, dock fall-through, pipe/pocket items, shared dirt, vanilla sleep rates, join resilience, ping overlay |
