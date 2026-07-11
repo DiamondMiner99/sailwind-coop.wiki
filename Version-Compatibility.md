@@ -4,7 +4,7 @@
 
 **Every crew member must run the exact same mod version, and the same Sailwind version (v0.38).**
 
-The network format is not yet versioned, so there is no handshake to catch a mismatch - mixed builds can fail to join or, worse, **desync silently**. When in doubt, have everyone re-extract the latest release zip and overwrite.
+Since v0.2.28 the mod version is checked at join: a mismatched joiner is refused with a message on both screens saying which side needs to update. (Older builds against each other still have no handshake and can fail to join or, worse, **desync silently**.) When in doubt, have everyone re-extract the latest release zip and overwrite.
 
 ## Wire-format changes by release
 
@@ -12,6 +12,7 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
+| v0.2.28 | 2026-07-10 | **Yes - all players must update** (new shipyard packet + boat sync field; joins from other versions are now refused with a clear message) | Version handshake at join; second crewed boat stays position-synced (old ship no longer freezes/"rotates in place" after buying a new one); hung lamps clickable for the whole crew; rejoin no longer yanks a bought ship back to the shipyard dock; shipyard close no longer teleports/damages the ship; a crewmate's sail handling no longer silently stops syncing after sail changes |
 | v0.2.27 | 2026-07-10 | No (compatible with v0.2.25/v0.2.26; each fix protects the machine that sees the bug) | Hotfix: violent lunge when a crewmate winches in someone else's anchor; moor rope vanishing on one machine only after long sessions; sails stuck looking furled for crew after a shipyard sail change |
 | v0.2.26 | 2026-07-10 | No (compatible with v0.2.25; the fix protects updated machines) | Hotfix: anchor rope stretched endlessly toward a distant island for joining players (ship pivoting/drifting around the rope) - the guest's anchor was frozen at their own pre-join location and physically tethered the boat |
 | v0.2.25 | 2026-07-10 | Additive (v0.2.24 can still join; crouch, persistence and most fixes need everyone updated) | MAJOR: crouch on avatars; guest inventory/vitals persist per host; join/admission overhaul (v0.2.23+ silently refused guests); guest sleep-warp crash fix; guest item-dupe fix + ghost self-clean; items float again (v0.38 vanilla regression); land pickup sync; mooring/lantern join sync |
