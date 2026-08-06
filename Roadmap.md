@@ -1,51 +1,72 @@
 # Roadmap
 
 Direction, not promises - this is an alpha driven by live playtest findings, so ordering
-shifts as sessions surface new issues. Updated 2026-07-02.
+shifts as sessions surface new issues. Updated 2026-08-06 (v0.3.0).
 
-## In progress
+## Shipped since this page was last written
 
-- **2026-07-02 evening playtest fix batch** - guest stuck in world-frame after unmoor,
-  mooring-rope grab contention, cargo falling through the dock on the other player's
-  screen, stall-purchase spawn position + cooked-food state, oakum purchases, shop
-  inspection giving observers free items, kettle/liquid authority for guests, fishing sync
-  (catches, hooks, line state), pipe sync, sleep-bar fill rate while underway.
+Everything here was on the roadmap and is now in a release. Full detail lives in the
+[changelog](https://github.com/DiamondMiner99/sailwind-coop/blob/main/CHANGELOG.md).
+
+- **Network version handshake** (v0.2.28) - a mismatched build is refused at join with a
+  message on both screens saying which side needs to update, instead of desyncing silently.
+- **Crew weight and heel** (v0.3.0) - crew mass now trims the boat, tied up or under way. It
+  turned out never to have worked in any released version: the check matching a crewmate to a
+  boat compared two different parts of the same ship.
+- **Avatar pose pass** (v0.3.0) - crouch is a squat rather than a kneel, feet sit on the deck
+  rather than above it, and the name tag follows the head.
+- **A character screen** (v0.3.0) - not on this page before, but the largest single addition
+  of the period.
+- **Finding a session without an invite** (v0.3.0) - friends playing now, asking to come
+  aboard, and a Friends button on the main menu.
+- **A loading screen for joining** (v0.3.0).
+- **Mooring rope sync** (v0.3.0) - carrying, throwing and hauling the length adjuster.
+- **Guest hull physics** (v0.3.0) - the "one boat at two different heights" bug.
+- **Mod compatibility gating** (v0.2.31 through v0.2.32, refined through v0.3.0) - Shipyard
+  Expansion, HMS Leopard, Sail Collision Fix, NAND Tweaks, Deep Ports and Towable Boats are
+  matched between crew, and a refusal now names the mod, the setting, the config section it
+  lives in and whether changing it needs a restart.
+- **At-sea sleep** (v0.2.35 through v0.2.37) - rest, audio and framerate.
 
 ## Near term
 
-- **Network version handshake** - reject mismatched builds with a clear message instead of
-  silent desyncs.
-- **Mod integration envelope** (community suggestion) - reserve a packet type carrying
-  `{plugin GUID, channel version, opaque payload}` plus a small runtime API
-  (`RegisterModChannel`, `SendModReliable/Unreliable`) so other mods can exchange messages
-  over the co-op session without new packet types or co-op releases per integration.
-  Host-relayed with per-channel rate limits; channels advertised in the lobby handshake so
-  integrations degrade gracefully when a peer lacks the mod. Ships together with the
-  version handshake (same wire change); public API lands once a first real consumer
-  validates the shape.
-- **Avatar pose pass** - real crouch animation (instead of the body sinking into the deck)
-  and whole-torso vertical look so you can tell where a crewmate is looking from a
-  distance.
 - **Recovery placement** - re-embark the crew on deck after a boat recovery instead of
-  leaving players at the dock (cause understood, needs a live session to validate).
+  leaving players at the dock. Cause understood; needs a live session to validate.
+- **The helm after a contested grab** - a crewmate who is refused the helm and then wins it
+  can have an unresponsive wheel for up to a second. The host should clear the refusal when
+  it grants the helm, rather than the guest inferring it from a timeout.
+- **A refusal should return you to the menu, not close the game.** A join is refused after
+  the co-op world has already loaded, so there is currently no clean point to return to.
+- **Accepting an invite with the game closed** should launch and then join. Today it launches
+  and stops.
+- **Eating and drinking animations** for crewmates. Food and water barrels already read
+  correctly because the item is visibly raised; the mug does not.
+- **Mod integration envelope** (community suggestion) - reserve a packet type carrying
+  `{plugin GUID, channel version, opaque payload}` plus a small runtime API so other mods can
+  exchange messages over the co-op session without a co-op release per integration.
+  Host-relayed with per-channel rate limits, channels advertised at the handshake so
+  integrations degrade gracefully when a peer lacks the mod.
 - **Ping in the debug overlay** (Shift+F8).
 
 ## Later / design-scale
 
-- **Multiple crewed boats in one session** - the big one; currently the crew shares the
+- **Multiple crewed boats in one session** - the big one; the crew currently shares the
   host's boat.
-- **Wallet / quartermaster design pass** - the shared wallet works but a few guest spend
-  paths still bypass host routing; decide the long-term money model.
-- **Crew weight & heel** - crew mass affecting boat trim as a deliberate feature.
+- **Wallet / quartermaster design pass** - the shared wallet works, but a few guest spend
+  paths still bypass host routing. Decide the long-term money model.
 - **Host-authoritative item identity** - the deep refactor that retires the whole class of
-  item id-aliasing bugs.
-- **Join snapshot chunking** - only needed if a very item-heavy world ever exceeds the
-  ~1 MB join packet limit (a diagnostic will tell us).
-- **Charting kit presence** - show the drawing player's quill/open-kit animation to
-  observers (map updates already sync live).
+  item id-aliasing bugs, and with it the held-item jitter that needs a holder-local pose.
+- **One co-op world instead of one per host.** The hidden co-op save is currently keyed per
+  host, so sailing with a different captain starts you somewhere else entirely.
+- **Seed a fresh install's world** by silently running New Game, instead of refusing to join
+  when there is no save to base a co-op world on.
+- **Join snapshot chunking** - only needed if a very item-heavy world exceeds the ~1 MB join
+  packet limit. A diagnostic will say when.
+- **Charting kit presence** - show the drawing player's quill and open kit to observers. Map
+  updates already sync live.
 
 ## Longer-horizon ideas
 
-A large brainstorm of crew-gameplay ideas (stations & roles, multi-person tasks, navigator
+A large brainstorm of crew-gameplay ideas (stations and roles, multi-person tasks, navigator
 as a real crew role, signalling, ship's ledger, and more) exists as an internal wishlist;
 items graduate from there onto this page when they get scheduled.
