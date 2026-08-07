@@ -1,7 +1,7 @@
 # Roadmap
 
 Direction, not promises - this is an alpha driven by live playtest findings, so ordering
-shifts as sessions surface new issues. Updated 2026-08-06 (v0.3.0).
+shifts as sessions surface new issues. Updated 2026-08-06 (v0.3.1).
 
 ## Shipped since this page was last written
 
@@ -27,6 +27,10 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
   matched between crew, and a refusal now names the mod, the setting, the config section it
   lives in and whether changing it needs a restart.
 - **At-sea sleep** (v0.2.35 through v0.2.37) - rest, audio and framerate.
+- **Sails in sync on every boat** (v0.3.1) - surfaced by the 2026-08-06 playtest rather than
+  this page. Rope and sail state now syncs for the whole fleet, not only the boat you stand
+  on, and the captain's machine heals a drifted boat on a slow cycle and again the moment a
+  crewmate boards it.
 
 ## Near term
 
