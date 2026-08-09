@@ -1,7 +1,7 @@
 # Roadmap
 
 Direction, not promises - this is an alpha driven by live playtest findings, so ordering
-shifts as sessions surface new issues. Updated 2026-08-06 (v0.3.1).
+shifts as sessions surface new issues. Updated 2026-08-09 (v0.3.2).
 
 ## Shipped since this page was last written
 
