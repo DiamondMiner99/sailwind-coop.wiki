@@ -1,7 +1,7 @@
 # Roadmap
 
 Direction, not promises - this is an alpha driven by live playtest findings, so ordering
-shifts as sessions surface new issues. Updated 2026-08-09 (v0.3.2).
+shifts as sessions surface new issues. Updated 2026-09-14 (v0.4.0).
 
 ## Shipped since this page was last written
 
@@ -27,6 +27,14 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
   matched between crew, and a refusal now names the mod, the setting, the config section it
   lives in and whether changing it needs a restart.
 - **At-sea sleep** (v0.2.35 through v0.2.37) - rest, audio and framerate.
+- **Weather sync** (v0.4.0) - fog, storm visuals and the active storm set follow the captain.
+- **Market sync** (v0.4.0) - every port's supply, the exchange rates and the price book.
+- **Held tools in crewmates' hands** (v0.4.0) - the Tier A arm pose, no wire change needed.
+- **The player model became its own mod** (v0.4.0) - bodies, the character screen, the parchment
+  pause menu and Recover Boat live in
+  [Sailwind Player Model](https://github.com/DiamondMiner99/sailwind-playermodel), which co-op
+  bundles and depends on. It also carries color choices for skin, hair, cloth, trim, leather and
+  metal, which now reach the crew.
 - **Sails in sync on every boat** (v0.3.1) - surfaced by the 2026-08-06 playtest rather than
   this page. Rope and sail state now syncs for the whole fleet, not only the boat you stand
   on, and the captain's machine heals a drifted boat on a slow cycle and again the moment a
@@ -43,8 +51,14 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
   the co-op world has already loaded, so there is currently no clean point to return to.
 - **Accepting an invite with the game closed** should launch and then join. Today it launches
   and stops.
+- **Poses for fixed objects** - the helm, a winch, the bilge pump, a ladder. Held tools are done;
+  these need one packet that says which crewmate is using the object, because the boat-control
+  packets do not carry that today.
+- **A downed state** - a crewmate who passes out is visibly on the deck rather than standing.
+  Shared work with the Player Model mod.
 - **Eating and drinking animations** for crewmates. Food and water barrels already read
   correctly because the item is visibly raised; the mug does not.
+- **HMS Leopard cannon fire** - audio, flash and smoke for the rest of the crew. Cosmetic only.
 - **Mod integration envelope** (community suggestion) - reserve a packet type carrying
   `{plugin GUID, channel version, opaque payload}` plus a small runtime API so other mods can
   exchange messages over the co-op session without a co-op release per integration.
