@@ -1,7 +1,7 @@
 # Roadmap
 
 Direction, not promises - this is an alpha driven by live playtest findings, so ordering
-shifts as sessions surface new issues. Updated 2026-08-09 (v0.3.2).
+shifts as sessions surface new issues. Updated 2026-09-15 (v0.4.0).
 
 ## Shipped since this page was last written
 
@@ -27,6 +27,17 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
   matched between crew, and a refusal now names the mod, the setting, the config section it
   lives in and whether changing it needs a restart.
 - **At-sea sleep** (v0.2.35 through v0.2.37) - rest, audio and framerate.
+- **Weather sync** (v0.4.0) - fog, storm visuals and the active storm set follow the captain.
+- **Market sync** (v0.4.0) - every port's supply, the exchange rates and the price book.
+- **Held tools in crewmates' hands** (v0.4.0) - what a crewmate carries is held the way that item is held.
+- **Crewmates working the ship** (v0.4.0) - both hands on the wheel, winches, the anchor winch, the bilge pump, sail pushers and mooring ropes, carried by a packet that says who is using what.
+- **Sitting** (v0.4.0) - chairs, rails, crates, benches, spars and the floor, beds, and the seat of the pants smoking on a lit stove, seen by the whole crew.
+- **An Invites screen** (v0.4.0) - every invite waiting for an answer, one per sender, with Join, Not now and Ignore.
+- **The player model became its own mod** (v0.4.0) - bodies, the character screen, the parchment
+  pause menu and Recover Boat live in
+  [Sailwind Player Model](https://github.com/DiamondMiner99/sailwind-playermodel), which co-op
+  bundles and depends on. It also carries color choices for skin, hair, cloth, trim, leather and
+  metal, which now reach the crew.
 - **Sails in sync on every boat** (v0.3.1) - surfaced by the 2026-08-06 playtest rather than
   this page. Rope and sail state now syncs for the whole fleet, not only the boat you stand
   on, and the captain's machine heals a drifted boat on a slow cycle and again the moment a
@@ -43,8 +54,10 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
   the co-op world has already loaded, so there is currently no clean point to return to.
 - **Accepting an invite with the game closed** should launch and then join. Today it launches
   and stops.
+- **A downed state** - a crewmate knocked off their feet is visibly on the deck rather than standing. Built with the Player Model mod and held back until a boat brushing a fallen body stops throwing it.
 - **Eating and drinking animations** for crewmates. Food and water barrels already read
   correctly because the item is visibly raised; the mug does not.
+- **HMS Leopard cannon fire** - audio, flash and smoke for the rest of the crew. Cosmetic only.
 - **Mod integration envelope** (community suggestion) - reserve a packet type carrying
   `{plugin GUID, channel version, opaque payload}` plus a small runtime API so other mods can
   exchange messages over the co-op session without a co-op release per integration.
