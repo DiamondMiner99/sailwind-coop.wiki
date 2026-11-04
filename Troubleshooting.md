@@ -12,7 +12,7 @@ When something goes wrong, grab both files from both machines before relaunching
 ## A crewmate can't see the host / connection issues
 
 - Make sure everyone is on the **exact same mod build** - re-extract the release zip, overwriting, on every machine. This is the #1 cause of broken sessions; see [Version Compatibility](Version-Compatibility).
-- Everyone must be on the same **Sailwind version** (v0.38).
+- Everyone must be on the same **Sailwind version** (v0.40).
 - Check Steam shows you online (not invisible/away/offline). Steam friend invites and P2P require it.
 - Have the host close and re-open the lobby, then re-invite.
 

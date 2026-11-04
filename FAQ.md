@@ -25,7 +25,7 @@ The world can't pause in co-op (time is shared), so the pause menu doesn't freez
 Yes, with one launch option: `WINEDLLOVERRIDES="winhttp=n,b" %command%`. See [Installation](Installation).
 
 **Which game version does it need?**
-Sailwind **v0.38**, on every machine. A game update can break the mod until a new mod release.
+Sailwind **v0.40**, on every machine. A game update can break the mod until a new mod release.
 
 **Is it compatible with other mods?**
 Maybe. It patches many game systems with Harmony and may conflict with mods touching the same systems. If you use other BepInEx mods, use the manual install so you don't overwrite your setup.

@@ -10,6 +10,8 @@ The authoritative copy of this list lives in the repo at [KNOWN-ISSUES.md](https
 
 ## Open / deferred
 
+- **Guests losing rest, food and water about three times as fast as the host.** Reported, with no cause found in the code. Co-op writes a `[NEEDS]` line to `BepInEx/LogOutput.log` every 30 seconds on every machine. The lines from both machines would show whether a real multiplier is involved.
+- **Randomized forage follows the host.** The host spawns it for the crew and only within 300 m of its own camera, so a guest alone on an island sees it only while the host is nearby.
 - **Recovery placement ("recover-under-pier").** After a host boat recovery, the player may end up at the dock instead of re-embarked on the deck in some cases. The cause is understood but the fix needs a live v0.38 session to confirm.
 - **Very large join snapshots.** A world with hundreds of items can produce a join packet that exceeds the ~1 MB Steam reliable-P2P limit, which would fail the join. The host log prints an `OVERSIZE` line if this happens. It hasn't been seen on a real save yet; if you hit it, report it.
 - **Shared clock pauses while the host is in a menu.** The host broadcasts time, so the day/clock briefly pauses for everyone while the host is in a menu. Cosmetic for short visits.
@@ -24,7 +26,7 @@ The authoritative copy of this list lives in the repo at [KNOWN-ISSUES.md](https
 ## Compatibility
 
 - **Everyone must run the same mod build AND the same Sailwind version.** The network format is not yet versioned, so a mismatch can desync silently. See [Version Compatibility](Version-Compatibility).
-- **Targets Sailwind v0.38.** Game updates can break the Harmony hooks; a new game patch may need a mod update.
+- **Targets Sailwind v0.40.** Game updates can break the Harmony hooks; a new game patch may need a mod update.
 - **Heavy Harmony patching**: may conflict with other mods that patch the same systems.
 - **No dedicated servers.** Co-op is host-authoritative over Steam P2P via friend invites only; the host must stay connected.
 

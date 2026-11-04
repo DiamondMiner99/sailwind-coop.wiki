@@ -1,7 +1,7 @@
 # Roadmap
 
 Direction, not promises - this is an alpha driven by live playtest findings, so ordering
-shifts as sessions surface new issues. Updated 2026-09-15 (v0.4.0).
+shifts as sessions surface new issues. Updated 2026-11-04 (v0.5.0).
 
 ## Shipped since this page was last written
 
@@ -27,6 +27,10 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
   matched between crew, and a refusal now names the mod, the setting, the config section it
   lives in and whether changing it needs a restart.
 - **At-sea sleep** (v0.2.35 through v0.2.37) - rest, audio and framerate.
+- **Houses** (v0.5.0) - buying, shared ownership, stored items, doors and house sleep.
+- **Sailwind 0.39 and 0.40** (v0.5.0) - including shared forage and tobacco packs.
+- **Shared sea** (v0.5.0) - the same swell on every machine.
+- **Items in sync on the way back into range** (v0.5.0) - boats and houses take their contents from the host with full state.
 - **Weather sync** (v0.4.0) - fog, storm visuals and the active storm set follow the captain.
 - **Market sync** (v0.4.0) - every port's supply, the exchange rates and the price book.
 - **Held tools in crewmates' hands** (v0.4.0) - what a crewmate carries is held the way that item is held.
@@ -45,6 +49,7 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
 
 ## Near term
 
+- **Ship games** - dice and cards at the table, in the next release, along with Thunderstore and Nexus listings.
 - **Recovery placement** - re-embark the crew on deck after a boat recovery instead of
   leaving players at the dock. Cause understood; needs a live session to validate.
 - **The helm after a contested grab** - a crewmate who is refused the helm and then wins it
