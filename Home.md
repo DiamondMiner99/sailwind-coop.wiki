@@ -27,7 +27,7 @@ One hull, many hands: somebody on the helm, somebody trimming the sails, somebod
 | | |
 |---|---|
 | Latest release | See the [Releases page](https://github.com/DiamondMiner99/sailwind-coop/releases) |
-| Game version | Sailwind **v0.40.1** |
+| Game version | Sailwind **v0.41** |
 | Crew size | **2-8 players** (host + up to 7 guests, configurable) |
 | Networking | Steam P2P via friend invites - no servers, no port forwarding |
 | Architecture | Host-authoritative, star topology (guests connect to the host) |

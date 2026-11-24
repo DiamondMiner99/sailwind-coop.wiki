@@ -26,7 +26,7 @@ The authoritative copy of this list lives in the repo at [KNOWN-ISSUES.md](https
 ## Compatibility
 
 - **Everyone must run the same mod build AND the same Sailwind version.** The network format is not yet versioned, so a mismatch can desync silently. See [Version Compatibility](Version-Compatibility).
-- **Targets Sailwind v0.40.1.** Game updates can break the Harmony hooks; a new game patch may need a mod update.
+- **Targets Sailwind v0.41.** Game updates can break the Harmony hooks; a new game patch may need a mod update.
 - **Heavy Harmony patching**: may conflict with other mods that patch the same systems.
 - **No dedicated servers.** Co-op is host-authoritative over Steam P2P via friend invites only; the host must stay connected.
 
