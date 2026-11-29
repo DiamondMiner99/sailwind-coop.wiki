@@ -2,7 +2,7 @@
 
 ## The rule
 
-**Every crew member must run the exact same mod version, and the same Sailwind version (v0.41 as of the v0.6.1 build).**
+**Every crew member must run the exact same mod version, and the same Sailwind version (v0.41 as of the v0.7.0 build).**
 
 Since v0.2.28 the mod version is checked at join: a mismatched joiner is refused with a message on both screens saying which side needs to update. (Older builds against each other still have no handshake and can fail to join or, worse, **desync silently**.) When in doubt, have everyone re-extract the latest release zip and overwrite.
 
@@ -12,6 +12,7 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
+| v0.7.0 | 2026-11-29 | Yes (one shared packet carries the new mod compat; the join check reads item slots) | Built for Sailwind 0.41. Thirteen more mods work in co-op: Better Storm, Better Fishing, Ship Shuffle, Terra Incognita, Shattered Seas, TimeScale, Alarm Clock, Sail Customization, Hanging Hammocks, Sailor's Keepsakes, Throwing Hooks, Sea Life and HelmVR. Name tags hide behind walls and over a crouched crewmate. Item mods only one player has warn instead of refusing. Bundles Player Model v0.2.2 |
 | v0.6.1 | 2026-11-24 | **Yes - all players must update** (a new packet carries the dirt on boat surfaces besides the main hull to a joining player; the shipyard packet carries boat paint, the cleaning packet carries which surface was swept, item spawns and resyncs carry whether an item is a floating find, and boat data in the join snapshot carries paint; a guest on a different game version is refused too) | Built for Sailwind 0.41, and needs it. Boat paint, floating items at sea, and dirt and cleaning on every boat surface are shared with the crew; a rope put down near a bollard ties up the same way for everyone; a failed save no longer stops every later save. Bundles Player Model v0.2.1 |
 | v0.6.0 | 2026-11-14 | **Yes - all players must update** (new packets carry a carried anchor's position, HooksHangMore hooks, a question about an item still shown in a crewmate's hands, MusicMod and Viking Horn notes, Sail Damage and FurstMate pets; mission data carries Postal Expansion mail, and crew appearance carries the full Player Model look) | Postal Expansion, Sail Damage, MusicMod, Viking Horn, HooksHangMore and FurstMate work in co-op; carried anchors show for the crew; an item set down no longer stays in a crewmate's hands on other machines; needs drain the same at any frame rate; invites are a tab of the Friends screen. Sailwind 0.40.1. Bundles Player Model v0.2.0 |
 | v0.5.0 | 2026-11-04 | **Yes - all players must update** (three new packets carry a boat or house's contents and a guest's request for a missing item, the drop packet carries a hook's wall attachment, item data carries nails, and the sleep, weather and door packets changed; a guest on a different game version is refused too) | Houses, Sailwind 0.39 and 0.40, shared sea, placement bucking, missing items, hooks, belt lanterns. Bundles Player Model v0.1.6 |

@@ -1,7 +1,7 @@
 # Roadmap
 
 Direction, not promises - this is an alpha driven by live playtest findings, so ordering
-shifts as sessions surface new issues. Updated 2026-11-24 (v0.6.1).
+shifts as sessions surface new issues. Updated 2026-11-29 (v0.7.0).
 
 ## Shipped since this page was last written
 
@@ -28,6 +28,7 @@ Everything here was on the roadmap and is now in a release. Full detail lives in
   lives in and whether changing it needs a restart.
 - **At-sea sleep** (v0.2.35 through v0.2.37) - rest, audio and framerate.
 - **Houses** (v0.5.0) - buying, shared ownership, stored items, doors and house sleep.
+- **Thirteen more mods in co-op** (v0.7.0) - Better Storm, Better Fishing, Ship Shuffle, Terra Incognita, Shattered Seas, TimeScale, Alarm Clock, Sail Customization, Hanging Hammocks, Sailor's Keepsakes, Throwing Hooks, Sea Life and HelmVR.
 - **Sailwind 0.41** (v0.6.1) - boat paint, floating items at sea, and dirt and cleaning on every boat surface are shared with the crew.
 - **More mods in co-op** (v0.6.0) - Postal Expansion, Sail Damage, MusicMod, Viking Horn, HooksHangMore and FurstMate.
 - **Anchors carried by a crewmate** (v0.6.0) - shown in their hands and set where they set it.
