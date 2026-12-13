@@ -2,7 +2,7 @@
 
 ## The rule
 
-**Every crew member must run the exact same mod version, and the same Sailwind version (v0.41 as of the v0.7.1 build).**
+**Every crew member must run the exact same mod version, and the same Sailwind version (v1.0 as of the v0.7.2 build).**
 
 Since v0.2.28 the mod version is checked at join: a mismatched joiner is refused with a message on both screens saying which side needs to update. (Older builds against each other still have no handshake and can fail to join or, worse, **desync silently**.) When in doubt, have everyone re-extract the latest release zip and overwrite.
 
@@ -12,6 +12,7 @@ Releases marked "wire changed" altered the network format: a client on that vers
 
 | Version | Date | Wire changed? | Highlights |
 |---------|------|---------------|-----------|
+| v0.7.2 | 2026-12-12 | No (a market sale the host turns down carries one more reason, which an older co-op shows as out of stock) - but the version handshake still requires the whole crew on the same build | Built for Sailwind 1.0, and needs it. A crewmate's market sale works on Sailwind 1.0; a mooring rope stows the same for the crew; floating items found at sea keep their place across a reload; axe firewood reaches the crew; with Shipyard Expansion 0.13.0, paint on its parts is shared. Bundles Player Model v0.2.5 |
 | v0.7.1 | 2026-12-02 | No (the Hand Over Hand messages ride the shared compat packet, and an older co-op ignores them) - but the version handshake still requires the whole crew on the same build | Built for Sailwind 0.41. Sailwind Hand Over Hand works in co-op: crewmates hold, haul and coil ropes in their hands, and coils and rope left lying lie the same way for the whole crew. Bundles Player Model v0.2.3 |
 | v0.7.0 | 2026-11-29 | Yes (one shared packet carries the new mod compat; the join check reads item slots) | Built for Sailwind 0.41. Thirteen more mods work in co-op: Better Storm, Better Fishing, Ship Shuffle, Terra Incognita, Shattered Seas, TimeScale, Alarm Clock, Sail Customization, Hanging Hammocks, Sailor's Keepsakes, Throwing Hooks, Sea Life and HelmVR. Name tags hide behind walls and over a crouched crewmate. Item mods only one player has warn instead of refusing. Bundles Player Model v0.2.2 |
 | v0.6.1 | 2026-11-24 | **Yes - all players must update** (a new packet carries the dirt on boat surfaces besides the main hull to a joining player; the shipyard packet carries boat paint, the cleaning packet carries which surface was swept, item spawns and resyncs carry whether an item is a floating find, and boat data in the join snapshot carries paint; a guest on a different game version is refused too) | Built for Sailwind 0.41, and needs it. Boat paint, floating items at sea, and dirt and cleaning on every boat surface are shared with the crew; a rope put down near a bollard ties up the same way for everyone; a failed save no longer stops every later save. Bundles Player Model v0.2.1 |
